@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>⚔️ ETERNO — Nossa Jornada para Construir um Reino Eterno</title>
+  <meta name="description" content="Painel de planejamento, guia, checklist e linha do tempo para nossa jornada no Minecraft.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Overlay para fechar menu mobile -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- Header Superior Mobile -->
+  <header class="mobile-header">
+    <button class="mobile-toggle" id="mobileMenuToggle" aria-label="Abrir Menu">☰</button>
+    <div class="brand-title font-medieval">⚔️ ETERNO</div>
+    <div class="progress-percent-val font-medieval" style="color:var(--text-gold);">0%</div>
+  </header>
+
+  <!-- Navigation Sidebar (Desktop & Mobile Drawer) -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <a href="#sec-inicio" class="brand-logo">
+        <span class="brand-icon">⚔️</span>
+        <span class="brand-title">ETERNO</span>
+      </a>
+      <p class="brand-subtitle">"Nossa jornada para construir um reino eterno."</p>
+    </div>
+
+    <!-- Widget de Progresso do Reino na Sidebar -->
+    <div class="sidebar-progress">
+      <div class="progress-header">
+        <span>PROGRESSO DO REINO</span>
+        <span class="progress-percent-val font-medieval" style="color:var(--color-emerald);">0%</span>
+      </div>
+      <div class="progress-bar-container">
+        <div class="progress-bar-fill"></div>
+      </div>
+    </div>
+
+    <!-- Links de Navegação das Seções -->
+    <nav class="sidebar-nav">
+      <a href="#sec-inicio" class="nav-item active"><span class="nav-icon">🏠</span> Início</a>
+      <a href="#sec-jornada" class="nav-item"><span class="nav-icon">🎯</span> Objetivos</a>
+      <a href="#sec-timeline" class="nav-item"><span class="nav-icon">🗓️</span> Timeline</a>
+      <a href="#sec-equipamentos" class="nav-item"><span class="nav-icon">⚔️</span> Equipamentos</a>
+      <a href="#sec-encantamentos" class="nav-item"><span class="nav-icon">✨</span> Encantamentos</a>
+      <a href="#sec-pocoes" class="nav-item"><span class="nav-icon">🧪</span> Poções</a>
+      <a href="#sec-conquistas" class="nav-item"><span class="nav-icon">🏆</span> Conquistas</a>
+      <a href="#sec-reino" class="nav-item"><span class="nav-icon">🏰</span> Reino</a>
+      <a href="#sec-farms" class="nav-item"><span class="nav-icon">🌾</span> Farms</a>
+      <a href="#sec-recursos" class="nav-item"><span class="nav-icon">📦</span> Recursos</a>
+      <a href="#sec-exploracao" class="nav-item"><span class="nav-icon">🧭</span> Exploração</a>
+      <a href="#sec-villagers" class="nav-item"><span class="nav-icon">👨🌾</span> Villagers</a>
+      <a href="#sec-guia" class="nav-item"><span class="nav-icon">📖</span> Guia</a>
+      <a href="#sec-diario" class="nav-item"><span class="nav-icon">📜</span> Diário</a>
+    </nav>
+  </aside>
+
+  <!-- Conteúdo Principal -->
+  <main class="main-content">
+
+    <!-- 1. HERO / INÍCIO -->
+    <section id="sec-inicio">
+      <div class="hero-banner">
+        <div class="hero-badge">🏰 MUNDO MINECRAFT MULTIPLAYER</div>
+        <h1 class="hero-title font-medieval">⚔️ ETERNO</h1>
+        <p class="hero-tagline">"Nossa jornada para construir um reino eterno."</p>
+
+        <div class="hero-goal-box">
+          <div class="goal-info">
+            <h3 class="font-medieval">🏰 NOSSO GRANDE OBJETIVO</h3>
+            <p>Construir um reino completo e autossuficiente no Minecraft com castelo, muralhas, vila e farms avançadas.</p>
+          </div>
+
+          <div class="hero-progress-display">
+            <div>
+              <div style="font-size:0.8rem; color:var(--text-muted); text-transform:uppercase;">Progresso Geral</div>
+              <div class="progress-bar-container" style="width:200px; height:16px; margin-top:0.3rem;">
+                <div class="progress-bar-fill"></div>
+              </div>
+            </div>
+            <div class="hero-progress-percent progress-percent-val">0%</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. NOSSA JORNADA (OBJETIVOS / MAPA DE PROGRESSÃO) -->
+    <section id="sec-jornada">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🎯 NOSSA JORNADA</h2>
+          <p class="section-subtitle">A linha de progressão para a dominação total do mundo.</p>
+        </div>
+      </div>
+
+      <div class="journey-path">
+        <a href="#phase-1" class="journey-node">
+          <span class="journey-node-icon">🌱</span>
+          <span class="journey-node-title">SOBREVIVÊNCIA</span>
+        </a>
+        <a href="#phase-2" class="journey-node">
+          <span class="journey-node-icon">💎</span>
+          <span class="journey-node-title">DIAMANTES</span>
+        </a>
+        <a href="#phase-3" class="journey-node">
+          <span class="journey-node-icon">🔥</span>
+          <span class="journey-node-title">NETHER</span>
+        </a>
+        <a href="#phase-4" class="journey-node">
+          <span class="journey-node-icon">⚔️</span>
+          <span class="journey-node-title">NETHERITE</span>
+        </a>
+        <a href="#sec-encantamentos" class="journey-node">
+          <span class="journey-node-icon">✨</span>
+          <span class="journey-node-title">ENCANTAMENTOS</span>
+        </a>
+        <a href="#sec-pocoes" class="journey-node">
+          <span class="journey-node-icon">🧪</span>
+          <span class="journey-node-title">POÇÕES</span>
+        </a>
+        <a href="#sec-exploracao" class="journey-node">
+          <span class="journey-node-icon">🐉</span>
+          <span class="journey-node-title">THE END</span>
+        </a>
+        <a href="#sec-farms" class="journey-node">
+          <span class="journey-node-icon">🌾</span>
+          <span class="journey-node-title">FARMS</span>
+        </a>
+        <a href="#sec-reino" class="journey-node">
+          <span class="journey-node-icon">🏰</span>
+          <span class="journey-node-title">REINO</span>
+        </a>
+        <a href="#sec-inicio" class="journey-node" style="border-color:var(--border-gold);">
+          <span class="journey-node-icon">👑</span>
+          <span class="journey-node-title" style="color:var(--text-gold);">ETERNO</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 3. TIMELINE DETALHADA (FASES 1 - 4) -->
+    <section id="sec-timeline">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🗓️ TIMELINE DETALHADA</h2>
+          <p class="section-subtitle">Marque os objetivos concluídos em cada estágio do jogo.</p>
+        </div>
+      </div>
+
+      <div class="timeline-phases">
+        <!-- FASE 1 -->
+        <div class="phase-card" id="phase-1">
+          <div class="phase-card-header">
+            <h3>🌱 FASE 1 — SOBREVIVÊNCIA</h3>
+            <span class="tag">Início do Mundo</span>
+          </div>
+          <div class="phase-card-body">
+            <div class="checklist-grid">
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f1_wood"><span class="check-text">Conseguir madeira</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f1_stone_tools"><span class="check-text">Fazer ferramentas de pedra</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f1_food"><span class="check-text">Conseguir comida</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f1_shelter"><span class="check-text">Construir abrigo inicial</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f1_iron"><span class="check-text">Conseguir ferro</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f1_diamonds"><span class="check-text">Conseguir primeiros diamantes</span></label>
+            </div>
+          </div>
+        </div>
+
+        <!-- FASE 2 -->
+        <div class="phase-card" id="phase-2">
+          <div class="phase-card-header">
+            <h3>💎 FASE 2 — PREPARAÇÃO</h3>
+            <span class="tag">Idade do Diamante</span>
+          </div>
+          <div class="phase-card-body">
+            <div class="checklist-grid">
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f2_diam_armor"><span class="check-text">Fazer armadura de diamante</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f2_diam_tools"><span class="check-text">Fazer ferramentas de diamante</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f2_enchant_table"><span class="check-text">Criar mesa de encantamento (com 15 estantes)</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f2_nether_portal"><span class="check-text">Criar Nether Portal</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f2_find_village"><span class="check-text">Encontrar uma vila de villagers</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f2_villagers"><span class="check-text">Conseguir villagers importantes (Mending/Librarian)</span></label>
+            </div>
+          </div>
+        </div>
+
+        <!-- FASE 3 -->
+        <div class="phase-card" id="phase-3">
+          <div class="phase-card-header">
+            <h3>🔥 FASE 3 — NETHER</h3>
+            <span class="tag">Dimensão Vermelha</span>
+          </div>
+          <div class="phase-card-body">
+            <div class="checklist-grid">
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f3_fortress"><span class="check-text">Encontrar Nether Fortress</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f3_blaze_rod"><span class="check-text">Conseguir Blaze Rods</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f3_nether_wart"><span class="check-text">Encontrar Nether Wart</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f3_bastion"><span class="check-text">Encontrar Bastion Remnant</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f3_ancient_debris"><span class="check-text">Conseguir Ancient Debris</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f3_craft_netherite"><span class="check-text">Criar Lingotes de Netherite</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EQUIPAMENTOS (FULL NETHERITE & FERRAMENTAS) -->
+    <section id="sec-equipamentos">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">⚔️ FASE 4 — FULL NETHERITE & FERRAMENTAS</h2>
+          <p class="section-subtitle">O arsenal perfeito e lendário para os soberanos do reino.</p>
+        </div>
+      </div>
+
+      <h3 class="font-medieval" style="color:var(--text-gold); margin-bottom:1.2rem; font-size:1.5rem;">🛡️ ARMADURA PERFEITA DE NETHERITE</h3>
+      <div class="gear-categories" id="phase-4" style="margin-bottom:2.5rem;">
+        <!-- Capacete -->
+        <div class="gear-card">
+          <div class="gear-title">🪖 CAPACETE DE NETHERITE</div>
+          <div class="gear-enchant-list">
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_helm_netherite"><span class="check-text">Capacete de Netherite</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_helm_prot4"><span class="check-text">Protection IV</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_helm_unb3"><span class="check-text">Unbreaking III</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_helm_mending"><span class="check-text">Mending</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_helm_resp3"><span class="check-text">Respiration III</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_helm_aqua"><span class="check-text">Aqua Affinity</span></label>
+          </div>
+        </div>
+
+        <!-- Peitoral -->
+        <div class="gear-card">
+          <div class="gear-title">🛡️ PEITORAL DE NETHERITE</div>
+          <div class="gear-enchant-list">
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_chest_netherite"><span class="check-text">Peitoral de Netherite</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_chest_prot4"><span class="check-text">Protection IV</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_chest_unb3"><span class="check-text">Unbreaking III</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_chest_mending"><span class="check-text">Mending</span></label>
+          </div>
+        </div>
+
+        <!-- Calças -->
+        <div class="gear-card">
+          <div class="gear-title">🦵 CALÇAS DE NETHERITE</div>
+          <div class="gear-enchant-list">
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_legs_netherite"><span class="check-text">Calças de Netherite</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_legs_prot4"><span class="check-text">Protection IV</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_legs_unb3"><span class="check-text">Unbreaking III</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_legs_mending"><span class="check-text">Mending</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_legs_swift3"><span class="check-text">Swift Sneak III</span></label>
+          </div>
+        </div>
+
+        <!-- Botas -->
+        <div class="gear-card">
+          <div class="gear-title">👢 BOTAS DE NETHERITE</div>
+          <div class="gear-enchant-list">
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_boots_netherite"><span class="check-text">Botas de Netherite</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_boots_prot4"><span class="check-text">Protection IV</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_boots_unb3"><span class="check-text">Unbreaking III</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_boots_mending"><span class="check-text">Mending</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_boots_feather4"><span class="check-text">Feather Falling IV</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_boots_depth3"><span class="check-text">Depth Strider III</span></label>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="font-medieval" style="color:var(--text-gold); margin-bottom:1.2rem; font-size:1.5rem;">⚒️ ARMAS E FERRAMENTAS LENDÁRIAS</h3>
+      <div class="gear-categories">
+        <!-- Espada -->
+        <div class="gear-card">
+          <div class="gear-title">⚔️ ESPADA DE NETHERITE</div>
+          <div class="gear-enchant-list">
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_sword_netherite"><span class="check-text">Espada de Netherite</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_sword_sharp5"><span class="check-text">Sharpness V</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_sword_unb3"><span class="check-text">Unbreaking III</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_sword_mending"><span class="check-text">Mending</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_sword_looting3"><span class="check-text">Looting III</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_sword_sweep3"><span class="check-text">Sweeping Edge III</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_sword_fire2"><span class="check-text">Fire Aspect II</span></label>
+          </div>
+        </div>
+
+        <!-- Picareta -->
+        <div class="gear-card">
+          <div class="gear-title">⛏️ PICARETA DE NETHERITE (FORTUNA)</div>
+          <div class="gear-enchant-list">
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_pick_netherite"><span class="check-text">Picareta de Netherite</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_pick_eff5"><span class="check-text">Efficiency V</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_pick_unb3"><span class="check-text">Unbreaking III</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_pick_mending"><span class="check-text">Mending</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_pick_fort3"><span class="check-text">Fortune III</span></label>
+          </div>
+        </div>
+
+        <!-- Machado -->
+        <div class="gear-card">
+          <div class="gear-title">🪓 MACHADO DE NETHERITE</div>
+          <div class="gear-enchant-list">
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_axe_netherite"><span class="check-text">Machado de Netherite</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_axe_eff5"><span class="check-text">Efficiency V</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_axe_unb3"><span class="check-text">Unbreaking III</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_axe_mending"><span class="check-text">Mending</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_axe_sharp5"><span class="check-text">Sharpness V / Silk Touch</span></label>
+          </div>
+        </div>
+
+        <!-- Arco & Elytra -->
+        <div class="gear-card">
+          <div class="gear-title">🏹 ARCO & 🪽 ELYTRA</div>
+          <div class="gear-enchant-list">
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_bow_power5"><span class="check-text">Arco (Power V, Flame, Infinity/Mending)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_shield_mending"><span class="check-text">Escudo (Unbreaking III, Mending)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_trident_loyalty"><span class="check-text">Tridente (Impaling V, Loyalty III, Channeling)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_crossbow_quick"><span class="check-text">Besta (Quick Charge III, Multishot)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="g_elytra_mending"><span class="check-text">Elytra (Unbreaking III, Mending)</span></label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ENCANTAMENTOS ENCYCLOPEDIA -->
+    <section id="sec-encantamentos">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">✨ GUIA DE ENCANTAMENTOS</h2>
+          <p class="section-subtitle">Consulte todos os encantamentos, níveis máximos e incompatibilidades.</p>
+        </div>
+        <div class="search-box">
+          <span class="search-icon">🔎</span>
+          <input type="text" class="search-input" id="enchantSearch" placeholder="Pesquisar encantamento...">
+        </div>
+      </div>
+
+      <div class="filter-tabs">
+        <button class="filter-btn enchant-filter-btn active" data-filter="Todos">Todos</button>
+        <button class="filter-btn enchant-filter-btn" data-filter="Armadura">Armadura</button>
+        <button class="filter-btn enchant-filter-btn" data-filter="Espada">Espada</button>
+        <button class="filter-btn enchant-filter-btn" data-filter="Ferramentas">Ferramentas</button>
+        <button class="filter-btn enchant-filter-btn" data-filter="Arco">Arco</button>
+        <button class="filter-btn enchant-filter-btn" data-filter="Besta">Besta</button>
+        <button class="filter-btn enchant-filter-btn" data-filter="Tridente">Tridente</button>
+      </div>
+
+      <div class="enchantments-grid" id="enchantmentsGrid">
+        <!-- Renderizado dinamicamente via script.js -->
+      </div>
+    </section>
+
+    <!-- 6. POÇÕES SECTION -->
+    <section id="sec-pocoes">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🧪 ALQUIMIA E POÇÕES</h2>
+          <p class="section-subtitle">Clique em qualquer poção para visualizar a receita detalhada no laboratório.</p>
+        </div>
+        <div class="search-box">
+          <span class="search-icon">🔎</span>
+          <input type="text" class="search-input" id="potionSearch" placeholder="Pesquisar poção...">
+        </div>
+      </div>
+
+      <div class="potions-grid" id="potionsGrid">
+        <!-- Renderizado dinamicamente via script.js -->
+      </div>
+    </section>
+
+    <!-- 7. CONQUISTAS (ADVANCEMENTS) -->
+    <section id="sec-conquistas" class="advancements-section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🏆 CONQUISTAS DO MUNDO</h2>
+          <p class="section-subtitle">Acompanhe seus Advancements na versão Java Edition do Minecraft.</p>
+        </div>
+      </div>
+
+      <div class="advancements-header-bar">
+        <div>
+          <div style="font-size:0.85rem; color:var(--text-muted); text-transform:uppercase;">Advancements Desbloqueados</div>
+          <div class="advancement-count" id="advancementCounter">0 / 25</div>
+        </div>
+        <div class="progress-bar-container" style="width:250px; height:14px;">
+          <div class="progress-bar-fill"></div>
+        </div>
+      </div>
+
+      <div class="phase-card">
+        <div class="phase-card-header">
+          <h3>📦 PRINCIPAIS CONQUISTAS</h3>
+          <span class="tag">Minecraft & Aventuras</span>
+        </div>
+        <div class="phase-card-body">
+          <div class="checklist-grid">
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="adv_stone_age"><span class="check-text">Stone Age (Minere pedra)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="adv_upgrade_hardware"><span class="check-text">Acquire Hardware (Lingote de ferro)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="adv_suit_up"><span class="check-text">Suit Up (Armadura de ferro)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="adv_diamonds"><span class="check-text">DIAMONDS! (Consiga diamantes)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="adv_cover_me_diamonds"><span class="check-text">Cover Me With Diamonds (Full Diamante)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="adv_we_need_deeper"><span class="check-text">We Need to Go Deeper (Construa Nether Portal)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="adv_into_fire"><span class="check-text">Into Fire (Consiga Blaze Rod)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="adv_local_brewery"><span class="check-text">Local Brewery (Prepare uma poção)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="adv_cover_me_debris"><span class="check-text">Cover Me In Debris (Full Netherite!)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="adv_eye_spy"><span class="check-text">Eye Spy (Encontre o Stronghold)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="adv_the_end"><span class="check-text">Free the End (Derrote o Ender Dragon)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="adv_sky_limit"><span class="check-text">Sky's the Limit (Consiga a Elytra)</span></label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CONSTRUÇÃO DO REINO -->
+    <section id="sec-reino">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🏰 CONSTRUÇÃO DO REINO</h2>
+          <p class="section-subtitle">Mapeamento e checklist arquitetônico da nossa fortaleza.</p>
+        </div>
+      </div>
+
+      <div class="kingdom-grid">
+        <!-- Castelo -->
+        <div class="phase-card">
+          <div class="phase-card-header">
+            <h3>🏰 CASTELO PRINCIPAL</h3>
+            <span class="tag">Sede Real</span>
+          </div>
+          <div class="phase-card-body">
+            <div class="checklist-grid" style="grid-template-columns: 1fr;">
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="k_throne"><span class="check-text">Sala do trono</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="k_rooms"><span class="check-text">Quartos dos Reis</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="k_library"><span class="check-text">Biblioteca Real</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="k_armory"><span class="check-text">Arsenal Real</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="k_map_room"><span class="check-text">Sala de mapas e estratégias</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="k_enchant_room"><span class="check-text">Sala de encantamentos</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="k_storage"><span class="check-text">Depósito central automatizado</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="k_towers"><span class="check-text">Torres de vigilância</span></label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Muralhas -->
+        <div class="phase-card">
+          <div class="phase-card-header">
+            <h3>🧱 MURALHAS & DEFESAS</h3>
+            <span class="tag">Proteção</span>
+          </div>
+          <div class="phase-card-body">
+            <div class="checklist-grid" style="grid-template-columns: 1fr;">
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="w_north"><span class="check-text">Muralha Norte</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="w_south"><span class="check-text">Muralha Sul</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="w_east"><span class="check-text">Muralha Leste</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="w_west"><span class="check-text">Muralha Oeste</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="w_gate"><span class="check-text">Portão principal com ponte levadiça</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="w_def_towers"><span class="check-text">Torres de defesa nos cantos</span></label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vila Medieval -->
+        <div class="phase-card">
+          <div class="phase-card-header">
+            <h3>🏘️ VILA MEDIEVAL</h3>
+            <span class="tag">Comércio</span>
+          </div>
+          <div class="phase-card-body">
+            <div class="checklist-grid" style="grid-template-columns: 1fr;">
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="v_houses"><span class="check-text">Casas dos camponeses</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="v_square"><span class="check-text">Praça central com fonte</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="v_market"><span class="check-text">Mercado de trocas</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="v_blacksmith"><span class="check-text">Ferreiro</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="v_church"><span class="check-text">Igreja / Catedral</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="v_tavern"><span class="check-text">Taverna do Aventureiro</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="v_stable"><span class="check-text">Estábulo real de cavalos</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FARMS AUTOMÁTICAS -->
+    <section id="sec-farms">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🌾 FARMS DO REINO</h2>
+          <p class="section-subtitle">Sistemas de produção automática para recursos infinitos.</p>
+        </div>
+      </div>
+
+      <div class="phase-card">
+        <div class="phase-card-body">
+          <div class="checklist-grid">
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f_iron"><span class="check-text">Farm de Ferro (Iron Golem)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f_food"><span class="check-text">Farm de Comida Automática</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f_wood"><span class="check-text">Farm de Madeira</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f_xp"><span class="check-text">Farm de XP (Enderman / Mob Spawner)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f_gunpowder"><span class="check-text">Farm de Pólvora (Creeper Farm)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f_gold"><span class="check-text">Farm de Ouro (Piglin no Nether)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f_villager_breeder"><span class="check-text">Farm de Villagers (Breeder)</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f_slime"><span class="check-text">Farm de Slime</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f_wool"><span class="check-text">Farm de Lã Colorida</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f_honey"><span class="check-text">Farm de Mel e Favo</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f_cane"><span class="check-text">Farm de Cana-de-Açúcar</span></label>
+            <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="f_bamboo"><span class="check-text">Farm de Bambu</span></label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. RECURSOS E MATERIAIS -->
+    <section id="sec-recursos">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">📦 MATERIAIS E RECURSOS</h2>
+          <p class="section-subtitle">Calculadora e rastreador de estoques para obras do Reino.</p>
+        </div>
+      </div>
+
+      <div class="resources-grid" id="resourcesGrid">
+        <!-- Renderizado dinamicamente via script.js -->
+      </div>
+    </section>
+
+    <!-- 11. EXPLORAÇÃO E ESTRUTURAS -->
+    <section id="sec-exploracao">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">🧭 GUIA DE EXPLORAÇÃO</h2>
+          <p class="section-subtitle">Estruturas encontradas e exploradas nas 3 dimensões.</p>
+        </div>
+      </div>
+
+      <div class="kingdom-grid">
+        <!-- Overworld -->
+        <div class="phase-card">
+          <div class="phase-card-header">
+            <h3>🌍 OVERWORLD</h3>
+            <span class="tag">Mundo Normal</span>
+          </div>
+          <div class="phase-card-body">
+            <div class="checklist-grid" style="grid-template-columns: 1fr;">
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_village"><span class="check-text">Village</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_stronghold"><span class="check-text">Stronghold</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_ancient_city"><span class="check-text">Ancient City</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_woodland_mansion"><span class="check-text">Woodland Mansion</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_ocean_monument"><span class="check-text">Ocean Monument</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_trial_chambers"><span class="check-text">Trial Chambers</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_pillager_outpost"><span class="check-text">Pillager Outpost</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_desert_temple"><span class="check-text">Desert Temple</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_jungle_temple"><span class="check-text">Jungle Temple</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_shipwreck"><span class="check-text">Shipwreck</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_mineshaft"><span class="check-text">Mineshaft</span></label>
+            </div>
+          </div>
+        </div>
+
+        <!-- Nether & The End -->
+        <div class="phase-card">
+          <div class="phase-card-header">
+            <h3>🔥 NETHER & 🐉 THE END</h3>
+            <span class="tag">Outras Dimensões</span>
+          </div>
+          <div class="phase-card-body">
+            <div class="checklist-grid" style="grid-template-columns: 1fr;">
+              <h4 style="color:var(--text-gold); font-size:0.9rem;">🔥 NETHER</h4>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_nether_fortress"><span class="check-text">Nether Fortress</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_bastion"><span class="check-text">Bastion Remnant</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_ruined_portal"><span class="check-text">Ruined Portal</span></label>
+
+              <h4 style="color:var(--color-amethyst); font-size:0.9rem; margin-top:1rem;">🐉 THE END</h4>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_end_city"><span class="check-text">End City</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_end_ship"><span class="check-text">End Ship</span></label>
+              <label class="check-item"><input type="checkbox" class="eterno-checkbox" data-id="exp_elytra_found"><span class="check-text">Elytra Resgatada</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. VILLAGERS GUIDE -->
+    <section id="sec-villagers">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">👨🌾 GUIA DE VILLAGERS</h2>
+          <p class="section-subtitle">Profissões, blocos de trabalho e as melhores trocas do jogo.</p>
+        </div>
+      </div>
+
+      <div class="villagers-grid" id="villagersGrid">
+        <!-- Renderizado dinamicamente via script.js -->
+      </div>
+    </section>
+
+    <!-- 13. GUIA DE MINERAÇÃO E MOBS -->
+    <section id="sec-guia">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">📖 GUIA COMPLETO DE MINERAÇÃO</h2>
+          <p class="section-subtitle">Níveis de altura Y e localização dos principais minérios.</p>
+        </div>
+      </div>
+
+      <div class="guide-box">
+        <h3 class="font-medieval" style="color:var(--text-gold);">⛏️ TABELA DE MINERAÇÃO DE MINÉRIOS (CAMADAS Y)</h3>
+        <p style="color:var(--text-muted); font-size:0.9rem; margin-top:0.3rem;">Versões modernas do Minecraft (1.18+ / 1.20+ / 1.21+)</p>
+
+        <table class="ore-table">
+          <thead>
+            <tr>
+              <th>Minério</th>
+              <th>Altura Ideal (Camada Y)</th>
+              <th>Dica de Mineração</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>⬛ Ancient Debris (Netherite)</td>
+              <td>Y = 15 no Nether</td>
+              <td>Use Camas ou TNTs na camada Y=15 para explodir Netherrack rapidamente.</td>
+            </tr>
+            <tr>
+              <td>💎 Diamante</td>
+              <td>Y = -58 a Y = -64</td>
+              <td>Minere em túneis retos na camada Y=-58 próximo à Bedrock (Cuidado com lava).</td>
+            </tr>
+            <tr>
+              <td>⚙️ Ferro</td>
+              <td>Y = 16 ou Y = 232 (Montanhas)</td>
+              <td>Abunda em grandes veias de minério na pedra profunda (Deepslate).</td>
+            </tr>
+            <tr>
+              <td>🪙 Ouro</td>
+              <td>Y = -16 (Mundo) / Y = 32-256 (Badlands)</td>
+              <td>No bioma Badlands/Mesa o ouro é extremamente comum nas alturas superficiais.</td>
+            </tr>
+            <tr>
+              <td>🔴 Redstone</td>
+              <td>Y = -58 a Y = -64</td>
+              <td>Gerada em grandes veias nas camadas mais profundas perto de diamantes.</td>
+            </tr>
+            <tr>
+              <td>🔵 Lápis-Lazúli</td>
+              <td>Y = 0</td>
+              <td>Essencial para mesa de encantamentos. Concentração maior ao redor de Y=0.</td>
+            </tr>
+            <tr>
+              <td>💚 Esmeralda</td>
+              <td>Y = 232 (Biomas de Montanha)</td>
+              <td>Encontrada apenas sob picos de montanha em veias individuais.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 14. DIÁRIO DE BORDO (JOURNAL) -->
+    <section id="sec-diario">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">📜 DIÁRIO DE BORDO</h2>
+          <p class="section-subtitle">Registre a história e os grandes marcos da nossa aventura.</p>
+        </div>
+      </div>
+
+      <div class="journal-timeline" id="journalTimeline">
+        <!-- Renderizado dinamicamente via script.js -->
+      </div>
+
+      <!-- Formulário para adicionar nova nota no diário -->
+      <form class="add-entry-form" id="addJournalForm">
+        <h4 class="font-medieval" style="color:var(--text-gold);">✍️ ESCREVER NOVO REGISTRO</h4>
+        <input type="text" class="form-input" id="journalDayInput" placeholder="Título (ex: DIA 25 — O Grande Desafio)" required>
+        <textarea class="form-textarea" id="journalTextInput" placeholder="Descreva os acontecimentos de hoje no servidor..." required></textarea>
+        <button type="submit" class="form-btn">Adicionar ao Diário</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>⚔️ <strong>ETERNO</strong> — Criado para acompanhar nossa jornada no Minecraft.</p>
+      <p style="margin-top:0.4rem; color:var(--text-muted);">Construído puramente com HTML5, CSS3 e Vanilla JavaScript.</p>
+    </footer>
+
+  </main>
+
+  <!-- MODAL DE POÇÃO POP-UP -->
+  <div class="modal-backdrop" id="potionModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modalPotionTitle" class="font-medieval">🧪 Poção</h3>
+        <button class="modal-close" onclick="closePotionModal()">✕</button>
+      </div>
+      <div class="modal-body" id="modalPotionContent">
+        <!-- Conteúdo preenchido dinamicamente via script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Script Principal -->
+  <script src="script.js"></script>
+</body>
+</html>
